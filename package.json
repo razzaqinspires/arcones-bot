@@ -1,0 +1,22 @@
+{
+  "name": "arcones-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp Arcones (ESM Version)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "pair": "node index.js --pair"
+  },
+  "author": "Arcones Project",
+  "license": "ISC",
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc.6",
+    "pino": "^9.1.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "pino-pretty": "^11.0.0"
+  }
+}
